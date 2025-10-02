@@ -1,0 +1,118 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f4f8fb;
+    color: #222;
+}
+header {
+    background: #0d8abc;
+    color: #fff;
+    padding: 20px 0 10px 0;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 16px;
+    border-radius: 20px;
+    transition: background 0.2s;
+}
+nav a.active, nav a:hover {
+    background: #fff;
+    color: #0d8abc;
+}
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 30px;
+}
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 2px 8px rgba(13,138,188,0.15);
+}
+.intro h2 {
+    text-align: center;
+    margin-top: 0;
+}
+.intro p {
+    text-align: center;
+    font-size: 1.1em;
+}
+button {
+    background: #0d8abc;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin: 20px auto 0 auto;
+    display: block;
+    transition: background 0.2s;
+}
+button:hover {
+    background: #095c7a;
+}
+.hidden {
+    display: none;
+}
+#skills {
+    margin-top: 20px;
+    animation: fadeIn 0.7s;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.about h2, .contact h2 {
+    color: #0d8abc;
+}
+footer {
+    text-align: center;
+    padding: 18px 0;
+    background: #eaf3fa;
+    color: #0d8abc;
+    border-top: 1px solid #cbe2f3;
+    margin-top: 40px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+input, textarea {
+    padding: 8px 12px;
+    border: 1px solid #cbe2f3;
+    border-radius: 8px;
+    font-size: 1em;
+}
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+#formResult {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #eaf3fa;
+    color: #0d8abc;
+    font-weight: 500;
+    text-align: center;
+}
